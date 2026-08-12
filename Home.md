@@ -1,5 +1,53 @@
 # 커머스 결제 시스템 프로젝트
 
+## ERD
+
+<img width="896" height="528" alt="image" src="https://github.com/user-attachments/assets/92153107-585c-4f32-b03d-b4bc5fb8bd11" />
+
+## Flowchart
+
+```mermaid
+flowchart TD
+
+    A[회원가입 / 로그인] --> B[JWT 발급]
+    B --> C[상품 조회]
+    C --> D[장바구니에 상품 추가]
+    D --> E[주문 생성 요청]
+
+    E --> F[장바구니 및 소유권 확인]
+    F --> G{모든 상품 재고 충분?}
+
+    G -- 아니오 --> H[주문 생성 실패]
+    H --> I[전체 트랜잭션 롤백]
+
+    G -- 예 --> J[상품 재고 선차감]
+    J --> K[ORDERS 생성<br/>상태: 결제대기]
+    K --> L[ORDER_ITEM 생성<br/>상품명 / 가격 스냅샷]
+    L --> M[PAYMENT 생성<br/>상태: 대기]
+
+    M --> N[모의 결제 요청]
+    N --> O{결제 결과}
+
+    O -- SUCCESS --> P[PAYMENT → 완료]
+    P --> Q[ORDERS → 주문완료]
+    Q --> R[장바구니 비우기]
+
+    O -- FAIL --> S[PAYMENT → 실패]
+    S --> T[ORDERS → 주문취소]
+    T --> U[선차감 재고 복구]
+    U --> V[장바구니 유지]
+
+    R --> W{주문 취소 요청?}
+
+    W -- 아니오 --> X[주문 완료]
+    W -- 예 --> Y[주문 소유권 / 상태 확인]
+
+    Y --> Z[ORDERS → 주문취소]
+    Z --> AA[PAYMENT → 취소]
+    AA --> AB[주문 상품 수량만큼 재고 복구]
+    AB --> AC[취소 완료]
+```
+
 ## 회의록
 
 [2026‐08‐12 회의](2026‐08‐12-회의)
