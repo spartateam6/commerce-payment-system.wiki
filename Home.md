@@ -54,6 +54,22 @@ feature -> pr -> develop -> main
       |- entity
 ```
 
+### 코드
+
+#### 결제
+
+- 대기 : `PENDING`
+- 완료 : `PAID`
+- 실패 : `FAILED`
+- 부분환불 : ``
+- 전체환불 : `REFUND`
+
+#### 주문
+
+- 결제대기 : `PENDING`
+- 주문완료 : `ORDERED`
+- 주문취소 : `CANCELED`
+
 ## 📌 ERD
 
 <img width="1341" alt="6조 팀플 - 프레임 2 (1)" src="https://github.com/user-attachments/assets/3a6f2468-b742-41c1-a9da-c74050cee286" />
