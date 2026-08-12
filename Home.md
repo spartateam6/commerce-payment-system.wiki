@@ -94,6 +94,7 @@ feature -> pr -> develop -> main
 | 시작 전 | 주문 | 주문 목록 조회 | `GET` | `/api/orders` |  |
 | 시작 전 | 주문 | 주문 상세 조회 | `GET` | `/api/orders/{orderId}` |  |
 | 시작 전 | 결제 | 모의 결제 승인 | `POST` | `/api/payments/confirm` |  |
+| 시작 전 | 결제 | 모의 결제 취소 | `POST` | `/api/payments/cancel` |  |
 
 ---
 
