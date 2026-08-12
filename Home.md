@@ -11,7 +11,7 @@
 #### Commit
 
 ```
-feature/~~  ->  main
+feature/~~  ->  dev  ->  main
 fix/~~
 refactor/~~
 ```
