@@ -4,6 +4,46 @@
 
 [2026‐08‐12 회의](2026‐08‐12-회의)
 
+## Team Convention
+
+### Git
+
+#### Commit
+
+```
+feature/~~  ->  main
+fix/~~
+refactor/~~
+```
+
+#### Workflow
+
+issue -> branch -> pr
+
+#### Branch 전략
+
+- main 브랜치
+  - 직접 Push 막기
+  - PR review 최소 인원 1~3명
+
+### 패키지 구조
+
+```
+|- common
+   |- dto
+   |- response
+   |- filter
+   |- exception
+|- config
+|- domain
+   |- ...
+      |- controller
+      |- service
+      |- dto
+      |- repository
+|- entity
+```
+
 ## ERD
 
 <img width="1341" alt="6조 팀플 - 프레임 2 (1)" src="https://github.com/user-attachments/assets/3a6f2468-b742-41c1-a9da-c74050cee286" />
