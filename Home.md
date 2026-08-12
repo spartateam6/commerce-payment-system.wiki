@@ -53,6 +53,29 @@ issue -> branch -> pr
 
 <img width="817" height="656" alt="image" src="https://github.com/user-attachments/assets/7399cd0b-d52f-4175-a07e-ca148b0c237c" />
 
+## 📌 전체 API 목록
+
+| 진행 상태 | 기능 분류 | 기능명 | HTTP Method | API Path | 담당자 |
+|:---:|:---:|---|:---:|---|:---:|
+| 시작 전 | 상품 | 상품 목록 조회 | `GET` | `/api/products` |  |
+| 시작 전 | 상품 | 상품 상세 조회 | `GET` | `/api/products/{productId}` |  |
+| 시작 전 | 회원 | 회원가입 | `POST` | `/api/auth/signup` |  |
+| 시작 전 | 회원 | 로그인 및 JWT 발급 | `POST` | `/api/auth/login` |  |
+| 시작 전 | 회원 | 내 정보 조회 | `GET` | `/api/members/me` |  |
+| 시작 전 | 장바구니 | 상품 담기 | `POST` | `/api/cart/items` |  |
+| 시작 전 | 장바구니 | 장바구니 조회 | `GET` | `/api/cart/items` |  |
+| 시작 전 | 장바구니 | 상품 수량 변경 | `PATCH` | `/api/cart/items/{cartItemId}` |  |
+| 시작 전 | 장바구니 | 상품 삭제 | `DELETE` | `/api/cart/items/{cartItemId}` |  |
+| 시작 전 | 장바구니 | 장바구니 비우기 | `DELETE` | `/api/cart/items` |  |
+| 시작 전 | 주문 | 주문 미리보기 | `GET` | `/api/orders/preview` |  |
+| 시작 전 | 주문 | 주문 생성 | `POST` | `/api/orders` |  |
+| 시작 전 | 주문 | 주문 전체 취소 | `POST` | `/api/orders/{orderId}/cancel` |  |
+| 시작 전 | 주문 | 주문 목록 조회 | `GET` | `/api/orders` |  |
+| 시작 전 | 주문 | 주문 상세 조회 | `GET` | `/api/orders/{orderId}` |  |
+| 시작 전 | 결제 | 모의 결제 승인 | `POST` | `/api/payments/confirm` |  |
+
+---
+
 ## Flowchart
 
 ```mermaid
