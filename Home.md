@@ -8,14 +8,24 @@
 
 ### Git
 
-#### Commit
+### branch
 
 ```
 feature/~~  ->  dev  ->  main
 fix/~~
 refactor/~~
 ```
+### Commit
+종류 | 의미
+-- | --
+feature | 새로운 기능
+fix | 버그 수정
+refactor | 동작 변경 없는 구조 개선
+docs | 문서 수정
+chore | 설정·빌드 작업
 
+
+<!-- notionvc: 3e75a566-b7ca-4ad8-abc6-7e712d7e597e -->
 #### Workflow
 
 issue -> branch -> pr
