@@ -6,14 +6,14 @@
 
 ## Team Convention
 
-### Git branch
+### 📌 Git branch
 
 ```
 feature/signup
 feature/product-list
 feature/cart-add
 ```
-### Git Commit
+### 📌 Git Commit
 종류 | 의미
 -- | --
 feature | 새로운 기능
@@ -26,7 +26,7 @@ chore | 설정·빌드 작업
 <!-- notionvc: 3e75a566-b7ca-4ad8-abc6-7e712d7e597e -->
 #### Workflow
 
-issue -> branch -> pr
+feature -> pr -> develop -> main
 
 #### Branch 전략
 
@@ -36,7 +36,7 @@ issue -> branch -> pr
 - develop 브랜치
   - 각자 작업한 내용은 여기로 merge
 
-### 패키지 구조
+### 📌 패키지 구조
 
 ```
 |- common
@@ -54,7 +54,7 @@ issue -> branch -> pr
       |- entity
 ```
 
-## ERD
+## 📌 ERD
 
 <img width="1341" alt="6조 팀플 - 프레임 2 (1)" src="https://github.com/user-attachments/assets/3a6f2468-b742-41c1-a9da-c74050cee286" />
 
@@ -86,7 +86,7 @@ issue -> branch -> pr
 
 ---
 
-## Flowchart
+## 📌 Flowchart
 
 ```mermaid
 flowchart TD
