@@ -35,6 +35,8 @@ issue -> branch -> pr
 - main 브랜치
   - 직접 Push 막기
   - PR review 최소 인원 1~3명
+- develop 브랜치
+  - 각자 작업한 내용은 여기로 merge
 
 ### 패키지 구조
 
