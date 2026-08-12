@@ -6,16 +6,14 @@
 
 ## Team Convention
 
-### Git
-
-### branch
+### Git branch
 
 ```
 feature/signup
 feature/product-list
 feature/cart-add
 ```
-### Commit
+### Git Commit
 종류 | 의미
 -- | --
 feature | 새로운 기능
