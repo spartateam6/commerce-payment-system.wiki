@@ -58,11 +58,6 @@ feature -> pr -> develop -> main
 
 <img width="1341" alt="6조 팀플 - 프레임 2 (1)" src="https://github.com/user-attachments/assets/3a6f2468-b742-41c1-a9da-c74050cee286" />
 
-
-## API 명세서
-
-<img width="817" height="656" alt="image" src="https://github.com/user-attachments/assets/7399cd0b-d52f-4175-a07e-ca148b0c237c" />
-
 ## 📌 전체 API 목록
 
 | 진행 상태 | 기능 분류 | 기능명 | HTTP Method | API Path | 담당자 |
