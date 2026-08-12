@@ -8,6 +8,10 @@
 
 <img width="896" height="528" alt="image" src="https://github.com/user-attachments/assets/92153107-585c-4f32-b03d-b4bc5fb8bd11" />
 
+## API 명세서
+
+<img width="817" height="656" alt="image" src="https://github.com/user-attachments/assets/7399cd0b-d52f-4175-a07e-ca148b0c237c" />
+
 ## Flowchart
 
 ```mermaid
