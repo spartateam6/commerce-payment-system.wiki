@@ -99,7 +99,7 @@ feature -> pr -> develop -> main
 
 ## 📌 Flowchart
 
-```mermaid
+
 flowchart TD
 
     A[회원가입 / 로그인] --> B[JWT 발급]
