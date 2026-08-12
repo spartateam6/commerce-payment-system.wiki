@@ -11,9 +11,9 @@
 ### branch
 
 ```
-feature/~~  ->  dev  ->  main
-fix/~~
-refactor/~~
+feature/signup
+feature/product-list
+feature/cart-add
 ```
 ### Commit
 종류 | 의미
