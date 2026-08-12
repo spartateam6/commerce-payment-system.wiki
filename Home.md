@@ -41,7 +41,7 @@ issue -> branch -> pr
       |- service
       |- dto
       |- repository
-|- entity
+      |- entity
 ```
 
 ## ERD
