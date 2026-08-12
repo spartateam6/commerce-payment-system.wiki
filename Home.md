@@ -1,5 +1,9 @@
 # 커머스 결제 시스템 프로젝트
 
+## 회의록
+
+[2026‐08‐12 회의](2026‐08‐12-회의)
+
 ## ERD
 
 <img width="896" height="528" alt="image" src="https://github.com/user-attachments/assets/92153107-585c-4f32-b03d-b4bc5fb8bd11" />
@@ -47,7 +51,3 @@ flowchart TD
     AA --> AB[주문 상품 수량만큼 재고 복구]
     AB --> AC[취소 완료]
 ```
-
-## 회의록
-
-[2026‐08‐12 회의](2026‐08‐12-회의)
