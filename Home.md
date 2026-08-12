@@ -62,7 +62,7 @@ feature -> pr -> develop -> main
 - 완료 : `PAID`
 - 실패 : `FAILED`
 - 부분환불 : ``
-- 전체환불 : `REFUND`
+- 취소 : `REFUND`
 
 #### 주문
 
