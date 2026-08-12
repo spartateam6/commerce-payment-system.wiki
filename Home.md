@@ -6,7 +6,7 @@
 
 ## ERD
 
-<img width="896" height="528" alt="image" src="https://github.com/user-attachments/assets/92153107-585c-4f32-b03d-b4bc5fb8bd11" />
+<img width="1341" height="745" alt="6조 팀플 - 프레임 2 (1)" src="https://github.com/user-attachments/assets/e6463fed-66ac-4768-b13e-fb448b2dedc1" />
 
 ## API 명세서
 
