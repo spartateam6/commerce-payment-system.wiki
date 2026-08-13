@@ -56,19 +56,31 @@ feature -> pr -> develop -> main
 
 ### 코드
 
-#### 결제
+#### Enum
 
-- 대기 : `PENDING`
-- 완료 : `PAID`
-- 실패 : `FAILED`
-- 부분환불 : ``
-- 취소 : `REFUND`
+- 결제
 
-#### 주문
+  - 대기 : `PENDING`
+  - 완료 : `PAID`
+  - 실패 : `FAILED`
+  - 부분환불 : ``
+  - 취소 : `REFUND`
 
-- 결제대기 : `PENDING`
-- 주문완료 : `ORDERED`
-- 주문취소 : `CANCELED`
+- 주문
+
+  - 결제대기 : `PENDING`
+  - 주문완료 : `ORDERED`
+  - 주문취소 : `CANCELED`
+
+#### 공통 응답 구조
+
+```json
+{
+  "code": "<오류 코드>",
+  "message": "<오류 메시지>",
+  "data": "<데이터> (존재하지 않을 수도 있음)"
+}
+```
 
 ## 📌 ERD
 
