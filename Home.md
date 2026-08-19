@@ -14,6 +14,7 @@ feature/signup
 feature/product-list
 feature/cart-add
 ```
+
 ### 📌 Git Commit
 종류 | 의미
 -- | --
@@ -59,19 +60,54 @@ feature -> pr -> develop -> main
 
 #### Enum
 
-- 결제
+- Order
 
-  - 대기 : `PENDING`
-  - 완료 : `PAID`
-  - 실패 : `FAILED`
-  - 부분환불 : ``
-  - 취소 : `REFUND`
+| Status | Description |
+|---|---|
+| `PAYMENT_PENDING` | 주문 생성 후 결제 대기 |
+| `CONFIRMED` | 결제 완료 및 주문 확정 |
+| `CANCELLED` | 주문 취소 또는 전액 환불 완료 |
 
-- 주문
+- Payment
 
-  - 결제대기 : `PENDING`
-  - 주문완료 : `ORDERED`
-  - 주문취소 : `CANCELED`
+| Status | Description |
+|---|---|
+| `PENDING` | 결제 대기 |
+| `PAID` | 결제 완료 |
+| `FAILED` | 결제 실패 |
+| `REFUNDED` | 전액 환불 완료 |
+
+- Refund
+
+| Status | Description |
+|---|---|
+| `COMPLETED` | 전액 환불 완료 |
+| `FAILED` | 전액 환불 실패 |
+
+- Point Transaction
+
+| Type | Description |
+|---|---|
+| `USE` | 포인트 사용 |
+| `EARN` | 포인트 적립 |
+| `USE_RESTORE` | 사용 포인트 반환 |
+| `EARN_REVOKE` | 적립 포인트 회수 |
+
+- Webhook Event
+
+| Status | Description |
+|---|---|
+| `RECEIVED` | 웹훅 수신 |
+| `PROCESSED` | 정상 처리 완료 |
+| `FAILED` | 처리 실패 |
+| `IGNORED` | 중복 이벤트 또는 처리 불필요 |
+
+- Product
+
+| Status | Description |
+|---|---|
+| `ON_SALE` | 판매 중 |
+| `DISCONTINUED` | 판매 중지 |
 
 #### 공통 응답 구조
 
